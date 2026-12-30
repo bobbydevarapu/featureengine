@@ -111,9 +111,10 @@ Response:
    Ensure database exists: `feature_engine`
 2. Start Redis  
    Default port: `6379`
-3. Build Project  
+3. Set `DB_PASSWORD` to your MySQL password in the environment. Set `DB_USERNAME` if your user differs from `root`, and `DB_URL` if your JDBC URL differs from `jdbc:mysql://localhost:3306/feature_engine`.
+4. Build Project  
    `mvn clean install`
-4. Run Application  
+5. Run Application  
    `java -jar target/featureengine-0.0.1-SNAPSHOT.jar`
 
 Application runs on: `http://localhost:8081`
